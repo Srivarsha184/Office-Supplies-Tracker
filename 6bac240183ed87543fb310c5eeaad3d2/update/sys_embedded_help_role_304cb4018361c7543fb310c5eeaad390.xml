@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1971816_office_0.supply_request_user" name="x_1971816_office_0.supply_request_user">f04cb88d8321c7543fb310c5eeaad339</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-16 09:43:42</sys_created_on>
+        <sys_id>304cb4018361c7543fb310c5eeaad390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>f04cb88d8321c7543fb310c5eeaad339</sys_name>
+        <sys_package display_value="Office Supplies Tracker" source="x_1971816_office_0">6bac240183ed87543fb310c5eeaad3d2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Office Supplies Tracker">6bac240183ed87543fb310c5eeaad3d2</sys_scope>
+        <sys_update_name>sys_embedded_help_role_304cb4018361c7543fb310c5eeaad390</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-16 09:43:42</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
